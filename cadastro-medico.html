@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Registrar Médico | MedFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="resultados.html">Especialidades</a></li>
+                    <li><a href="dashboard.html">Minhas Consultas</a></li>
+                    <li><a href="cadastro-medico.html" class="active">Para Médicos</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn-login" style="text-decoration:none;">Login</a>
+                <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container" style="margin-top: 30px;">
+        <nav style="font-size: 0.8rem; margin-bottom: 20px; color: var(--text-muted); font-weight: 500;">
+            Painel Admin > Médicos > <span style="color: var(--secondary);">Novo Registro</span>
+        </nav>
+
+        <h1 style="margin-bottom: 30px; font-weight: 800; color: var(--text-dark);">Registrar Novo Profissional</h1>
+        
+        <div class="card">
+            <h3 style="margin-bottom: 25px; display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 1.2rem;">📋</span> Informações Profissionais
+            </h3>
+            
+            <form id="formMedico">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>Nome Completo *</label>
+                        <input type="text" name="nome_medico" placeholder="Ex: Dr. Jonathan Smith" required>
+                    </div>
+                    <div class="form-group">
+                        <label>E-mail Profissional *</label>
+                        <input type="email" name="email" placeholder="medico@medflow.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CRM & Estado *</label>
+                        <div style="display: flex; gap: 10px;">
+                            <input type="text" name="crm" placeholder="123456" style="flex: 2;" required>
+                            <select name="uf" style="flex: 1;">
+                                <option value="SP">SP</option>
+                                <option value="RJ">RJ</option>
+                                <option value="MG">MG</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Especialidade Principal *</label>
+                        <select name="especialidade" required>
+                            <option value="">Selecione uma especialidade</option>
+                            <option value="Cardiologia">Cardiologia</option>
+                            <option value="Pediatria">Pediatria</option>
+                            <option value="Dermatologia">Dermatologia</option>
+                            <option value="Ginecologia">Ginecologia</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; gap: 15px; margin-top: 30px; border-top: 1px solid #eee; padding-top: 25px;">
+                    <button type="button" class="btn" style="background: #e2e8f0; color: #4a5568;" onclick="window.history.back()">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Registrar Médico no Sistema</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

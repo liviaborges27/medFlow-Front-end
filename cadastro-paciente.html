@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedFlow - Criar Conta</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body style="background: #f4f7f6; margin: 0;">
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="resultados.html">Especialistas</a></li>
+                    <li><a href="dashboard.html">Minhas Consultas</a></li>
+                    <li><a href="cadastro-medico.html">Para Médicos</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn-login" style="text-decoration:none;">Login</a>
+                <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 80px); padding: 40px 20px;">
+        
+        <div class="card" style="width: 100%; max-width: 500px; margin: 0 auto;">
+            <div class="logo" style="text-align: center; margin-bottom: 20px;">✚ Med<span>Flow</span></div>
+            <h2 style="text-align: center; margin-bottom: 10px;">Crie sua conta de paciente</h2>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-bottom: 30px;">
+                Entre para a maior rede de saúde digital.
+            </p>
+            
+            <form id="formPaciente">
+                <div class="form-group">
+                    <label>Nome Completo</label>
+                    <input type="text" name="nome_paciente" placeholder="Seu nome completo" required>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="form-group">
+                        <label>CPF</label>
+                        <input type="text" name="cpf" placeholder="000.000.000-00" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Data de Nasc.</label>
+                        <input type="date" name="data_nascimento" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>E-mail</label>
+                    <input type="email" name="email" placeholder="exemplo@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Senha</label>
+                    <input type="password" name="senha" placeholder="Mínimo 8 caracteres" required>
+                </div>
+
+                <button type="submit" class="btn btn-success" style="width: 100%; padding: 15px; font-size: 1rem; margin-top: 10px;">
+                    Criar minha conta ➜
+                </button>
+            </form>
+
+            <p style="text-align: center; margin-top: 25px; font-size: 0.9rem;">
+                Já possui conta? <a href="login.html" style="color: var(--secondary); font-weight: 700; text-decoration: none;">Fazer login</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

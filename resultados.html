@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>MedFlow | Resultados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="header-container">
+        <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="resultados.html">Especialistas</a></li>
+                <li><a href="dashboard.html">Minhas Consultas</a></li>
+                <li><a href="cadastro-medico.html">Para Médicos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+        </div>
+    </div>
+</header>
+
+    <div class="container" style="display: grid; grid-template-columns: 280px 1fr; gap: 30px;">
+        <aside>
+            <div class="card" style="position: sticky; top: 100px;">
+                <h3 style="margin-bottom: 20px; font-size: 1.1rem;">Filtros</h3>
+                <div class="form-group">
+                    <label>MODALIDADE</label>
+                    <label style="font-weight: normal; margin-top: 10px;"><input type="checkbox" checked> Telemedicina</label>
+                    <label style="font-weight: normal;"><input type="checkbox"> Presencial</label>
+                </div>
+                <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+                <div class="form-group">
+                    <label>PREÇO (R$)</label>
+                    <input type="range" min="100" max="1000" style="padding: 0;">
+                </div>
+            </div>
+        </aside>
+
+        <section>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                <h2 style="font-size: 1.4rem;">Cardiologistas em São Paulo</h2>
+                <select style="border:none; background:none; font-weight:600;">
+                    <option>Ordernar por: Relevância</option>
+                </select>
+            </div>
+
+            <div class="card" style="display: flex; gap: 25px; margin-bottom: 20px;">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=200&h=200&fit=crop" style="width: 120px; height: 120px; border-radius: 12px; object-fit: cover;">
+                <div style="flex: 1;">
+                    <h3 style="color: var(--secondary);">Dr. Ricardo Mendes</h3>
+                    <p style="color: var(--text-muted); font-weight: 500; margin-bottom: 5px;">Cardiologia Clínica</p>
+                    <span style="color: #f6ad55;">★★★★★ <span style="color:var(--text-muted); font-size: 0.8rem;">(128 avaliações)</span></span>
+                    <div style="margin-top: 15px; display: flex; gap: 10px;">
+                        <span style="background: #e1f5fe; color: #01579b; padding: 4px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">Telemedicina</span>
+                    </div>
+                </div>
+                <div style="text-align: right; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">VALOR DA CONSULTA</p>
+                        <h2 style="color: var(--text-dark);">R$ 350,00</h2>
+                    </div>
+                    <a href="perfil.html" class="btn btn-success">Agendar Agora</a>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

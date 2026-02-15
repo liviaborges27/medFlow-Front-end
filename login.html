@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedFlow - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: linear-gradient(135deg, #e0f2f1 0%, #e1f5fe 100%); margin: 0;">
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="resultados.html">Especialistas</a></li>
+                    <li><a href="dashboard.html">Minhas Consultas</a></li>
+                    <li><a href="cadastro-medico.html">Para Médicos</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn-login" style="color: var(--secondary); font-weight: 800;">Login</a>
+                <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 80px); padding: 20px;">
+        
+        <div class="card" style="width: 100%; max-width: 400px; padding: 40px; text-align: center;">
+            <div class="logo" style="margin-bottom: 20px; justify-content: center;">✚ Med<span>Flow</span></div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Área do Paciente</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 30px;">Bem-vindo de volta! Acesse sua conta.</p>
+
+            <form id="formLogin">
+                <div class="form-group" style="text-align: left;">
+                    <label>E-mail</label>
+                    <input type="email" name="email" placeholder="exemplo@email.com" required>
+                </div>
+                
+                <div class="form-group" style="text-align: left;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                        <label style="margin-bottom: 0;">Senha</label>
+                        <a href="#" style="font-size: 0.75rem; color: var(--secondary); text-decoration: none; font-weight: 600;">Esqueci minha senha</a>
+                    </div>
+                    <input type="password" name="senha" placeholder="Sua senha segura" required>
+                </div>
+
+                <button type="submit" class="btn btn-success" style="width: 100%; padding: 14px; font-size: 1rem; margin-top: 10px;">
+                    Entrar na conta
+                </button>
+            </form>
+
+            <p style="text-align: center; margin-top: 25px; font-size: 0.9rem; color: var(--text-muted);">
+                Ainda não tem conta? <a href="cadastro-paciente.html" style="color: var(--secondary); font-weight: 700; text-decoration: none;">Cadastre-se grátis</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

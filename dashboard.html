@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Paciente - MedFlow</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-grid { display: grid; grid-template-columns: 250px 1fr; gap: 30px; }
+        .sidebar-menu a { display: block; padding: 12px; text-decoration: none; color: var(--text-dark); border-radius: 8px; margin-bottom: 5px; }
+        .sidebar-menu a.active { background: var(--secondary); color: white; }
+        .status-badge { padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+        .status-confirmed { background: #e6fffa; color: #28a745; }
+    </style>
+</head>
+<body>
+   <header>
+    <div class="header-container">
+        <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="resultados.html">Especialistas</a></li>
+                <li><a href="dashboard.html">Minhas Consultas</a></li>
+                <li><a href="cadastro-medico.html">Para Médicos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+        </div>
+    </div>
+</header>
+
+    <div class="container dashboard-grid">
+        <aside class="sidebar-menu">
+            <a href="#" class="active">📅 Minhas Consultas</a>
+            <a href="#">👤 Meu Perfil</a>
+            <a href="#">💳 Pagamentos</a>
+            <a href="#">⚙️ Configurações</a>
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+            <a href="login.html" style="color: #dc3545;">🚪 Sair</a>
+        </aside>
+
+        <main>
+            <h2 style="margin-bottom: 20px;">Consultas Agendadas</h2>
+            
+            <div class="card" style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem;">
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <div style="text-align: center; background: #f0f7ff; padding: 10px; border-radius: 10px; min-width: 80px;">
+                        <span style="display: block; font-size: 12px; color: var(--secondary);">OUT</span>
+                        <strong style="font-size: 20px;">05</strong>
+                    </div>
+                    <div>
+                        <h4 style="margin:0;">Dr. Ricardo Mendes</h4>
+                        <p style="font-size: 14px; color: var(--text-muted);">Cardiologia • Presencial</p>
+                        <span class="status-badge status-confirmed">Confirmada</span>
+                    </div>
+                </div>
+                <div style="text-align: right;">
+                    <p style="font-weight: bold;">09:30 AM</p>
+                    <button class="btn btn-outline" style="padding: 5px 15px; font-size: 12px; margin-top: 10px;">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div style="background: #eef2f7; padding: 20px; border-radius: 12px; text-align: center;">
+                <p style="color: var(--text-muted);">Precisa de uma nova consulta?</p>
+                <a href="resultados.html" class="btn btn-primary" style="margin-top: 10px;">Buscar Médicos</a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

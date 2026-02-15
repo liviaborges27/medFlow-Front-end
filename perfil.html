@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedFlow | Perfil Dr. Ricardo Mendes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="resultados.html">Especialistas</a></li>
+                    <li><a href="dashboard.html">Minhas Consultas</a></li>
+                    <li><a href="cadastro-medico.html">Para Médicos</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn-login" style="text-decoration:none;">Login</a>
+                <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="display: grid; grid-template-columns: 1fr 380px; gap: 30px; margin-top: 40px;">
+        
+        <section>
+            <div class="card" style="display: flex; gap: 30px; align-items: flex-start; margin-bottom: 30px;">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&h=300&fit=crop" 
+                     alt="Dr. Ricardo Mendes" 
+                     style="width: 180px; height: 180px; border-radius: 16px; object-fit: cover; box-shadow: var(--shadow);">
+                
+                <div style="flex: 1;">
+                    <span style="background: #e1f5fe; color: var(--secondary); padding: 4px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 700;">CARDIOLOGISTA</span>
+                    <h1 style="font-size: 2.2rem; margin: 10px 0 5px; color: var(--text-dark);">Dr. Ricardo Mendes</h1>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 15px;">CRM 123456-SP • Especialista em Arritmologia</p>
+                    
+                    <div style="display: flex; gap: 20px; border-top: 1px solid #f1f5f9; padding-top: 20px;">
+                        <div>
+                            <p style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">Avaliação</p>
+                            <span style="color: #f6ad55; font-weight: bold;">4.9 ★ <span style="color: #cbd5e0; font-weight: 400;">(128)</span></span>
+                        </div>
+                        <div>
+                            <p style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">Experiência</p>
+                            <span style="font-weight: bold; color: var(--text-dark);">12 Anos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 15px;">Sobre o Especialista</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">
+                    O Dr. Ricardo Mendes é referência em Cardiologia Clínica com foco em arritmias e prevenção cardiovascular. 
+                    Formado pela USP com residência no InCor, atua com as tecnologias mais modernas para diagnóstico precoce e 
+                    atendimento humanizado. Disponível para consultas presenciais e telemedicina.
+                </p>
+            </div>
+        </section>
+
+        <aside>
+            <div class="card" style="position: sticky; top: 100px; border-top: 6px solid var(--secondary);">
+                <h3 style="margin-bottom: 5px;">Agende sua consulta</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px;">Selecione o melhor horário para hoje:</p>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 25px;">
+                    <button class="btn btn-outline-slot">09:00</button>
+                    <button class="btn btn-outline-slot">09:30</button>
+                    <button class="btn btn-outline-slot">10:00</button>
+                    <button class="btn btn-outline-slot">10:30</button>
+                    <button class="btn btn-outline-slot">14:00</button>
+                    <button class="btn btn-outline-slot">15:30</button>
+                </div>
+
+                <div style="background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 25px;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Consulta Particular</span>
+                        <span style="font-weight: 700;">R$ 350,00</span>
+                    </div>
+                    <p style="font-size: 0.75rem; color: #a0aec0;">* Aceita convênios Bradesco e Unimed</p>
+                </div>
+
+                <a href="agendamento.html" class="btn btn-success" style="width: 100%; text-align: center; padding: 15px; font-size: 1rem; box-shadow: 0 4px 12px rgba(40, 167, 69, 0.2);">
+                    Confirmar Horário
+                </a>
+            </div>
+        </aside>
+    </main>
+
+    <style>
+        /* Estilo específico para os botões de horário (slots) */
+        .btn-outline-slot {
+            background: transparent;
+            border: 1.5px solid #e2e8f0;
+            color: var(--text-dark);
+            padding: 10px;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+        .btn-outline-slot:hover {
+            border-color: var(--secondary);
+            color: var(--secondary);
+            background: #f0f7ff;
+        }
+        .btn-outline-slot:focus {
+            background: var(--secondary);
+            color: white;
+            border-color: var(--secondary);
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

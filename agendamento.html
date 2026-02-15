@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedFlow Admin | Registrar Médico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">✚ Med<span>Flow</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="resultados.html">Especialidades</a></li>
+                    <li><a href="dashboard.html">Minhas Consultas</a></li>
+                    <li><a href="cadastro-medico.html" class="active">Para Médicos</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn-login" style="text-decoration:none;">Login</a>
+                <a href="cadastro-paciente.html" class="btn btn-success">Cadastre-se</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 40px; max-width: 1000px;">
+        <nav style="font-size: 0.85rem; margin-bottom: 25px; color: var(--text-muted); font-weight: 500;">
+            Painel Admin <span style="margin: 0 8px;">></span> Médicos <span style="margin: 0 8px;">></span> <span style="color: var(--secondary); font-weight: 600;">Novo Registro</span>
+        </nav>
+
+        <h1 style="margin-bottom: 30px; font-weight: 800; color: var(--text-dark); font-size: 2rem; letter-spacing: -0.5px;">Registrar Novo Profissional</h1>
+        
+        <div class="card" style="padding: 40px;">
+            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 30px; border-bottom: 2px solid #f8fafc; padding-bottom: 20px;">
+                <span style="font-size: 1.5rem; background: #ebf4ff; padding: 10px; border-radius: 12px;">📋</span>
+                <h3 style="font-size: 1.25rem; color: var(--text-dark);">Informações Profissionais</h3>
+            </div>
+            
+            <form id="formMedico">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px;">
+                    <div class="form-group">
+                        <label>Nome Completo *</label>
+                        <input type="text" name="nome_medico" placeholder="Ex: Dr. Jonathan Smith" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>E-mail Profissional *</label>
+                        <input type="email" name="email" placeholder="medico@medflow.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>CRM & Estado *</label>
+                        <div style="display: flex; gap: 12px;">
+                            <input type="text" name="crm" placeholder="123456" style="flex: 2;" required>
+                            <select name="uf" style="flex: 1; cursor: pointer;">
+                                <option value="SP">SP</option>
+                                <option value="RJ">RJ</option>
+                                <option value="MG">MG</option>
+                                <option value="RS">RS</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Especialidade Principal *</label>
+                        <select name="especialidade" required style="cursor: pointer;">
+                            <option value="">Selecione a área...</option>
+                            <option value="Cardiologia">Cardiologia</option>
+                            <option value="Pediatria">Pediatria</option>
+                            <option value="Dermatologia">Dermatologia</option>
+                            <option value="Psiquiatria">Psiquiatria</option>
+                            <option value="Ortopedia">Ortopedia</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; gap: 15px; margin-top: 40px; border-top: 1px solid #f1f5f9; padding-top: 30px;">
+                    <button type="button" class="btn" style="background: #f1f5f9; color: #64748b; padding: 12px 30px;" onclick="window.history.back()">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="btn btn-primary" style="padding: 12px 40px; box-shadow: 0 4px 14px rgba(0, 74, 153, 0.25);">
+                        Salvar Registro
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <p style="text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 30px;">
+            Ao registrar, o médico receberá um e-mail para ativar sua conta e configurar a agenda.
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
